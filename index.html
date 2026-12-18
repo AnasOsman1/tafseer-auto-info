@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TafseerAuto — Centro Culturale Islamico Azzaituna</title>
+  <style>
+    :root { --bg: #081a14; --card: #0f2c22; --gold: #e4c173; --text: #f5f0e2; --muted: #c6d1cb; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #143a2e 0%, var(--bg) 70%);
+      color: var(--text); line-height: 1.65; min-height: 100vh;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px 64px; }
+    .card {
+      background: var(--card); border: 1px solid rgba(228,193,115,0.32);
+      border-radius: 16px; padding: 36px; box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+    }
+    .badge {
+      display: inline-block; font-size: 13px; letter-spacing: 0.4px; color: var(--gold);
+      border: 1px solid rgba(228,193,115,0.45); background: rgba(228,193,115,0.1);
+      padding: 4px 14px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 12px; font-size: 32px; color: #fffef9; }
+    h2 { margin: 28px 0 10px; font-size: 20px; color: var(--gold); }
+    p, li { color: var(--muted); }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(228,193,115,0.2); display: flex; gap: 22px; flex-wrap: wrap; }
+    footer { margin-top: 24px; font-size: 13px; color: rgba(245,240,226,0.6); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badge">Internal Non-Commercial Publishing Tool</div>
+      <h1>TafseerAuto</h1>
+      <p>
+        <strong>TafseerAuto</strong> is an internal, non-commercial educational publishing automation
+        maintained for <strong>Centro Culturale Islamico Azzaituna</strong>. It converts daily Arabic
+        Quranic Tafseer audio lessons into accessible Full HD videos that highlight the corresponding
+        verified Uthmani Quranic verses on screen so listeners can follow along clearly.
+      </p>
+
+      <h2>How It Works</h2>
+      <ul>
+        <li><strong>Audio intake:</strong> Authorized maintainers upload the centre's daily Arabic Tafseer audio recording to a private Google Drive inbox folder.</li>
+        <li><strong>Verse rendering:</strong> The pipeline aligns spoken verses with verified local Uthmani Quran text and renders a clean Arabic Mushaf-highlight MP4 video and matching Arabic thumbnail.</li>
+        <li><strong>Channel publishing:</strong> Authorized uploads are published directly to the centre's official YouTube channel via YouTube API Services with Arabic chapter timestamps and metadata.</li>
+      </ul>
+
+      <h2>Scope &amp; Access</h2>
+      <p>
+        TafseerAuto is used exclusively by authorized administrators of Centro Culturale Islamico Azzaituna
+        for a single community YouTube channel. It is not open to public sign-up, does not collect third-party
+        user data, and is completely non-commercial.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Maintainer contact: <a href="mailto:anas.osman.eng@gmail.com">anas.osman.eng@gmail.com</a>
+      </p>
+
+      <nav>
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>
+        <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+      </nav>
+    </div>
+    <footer>&copy; 2026 TafseerAuto &middot; Centro Culturale Islamico Azzaituna</footer>
+  </div>
+</body>
+</html>
